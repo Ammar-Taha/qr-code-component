@@ -1,0 +1,77 @@
+/* ============ TOKENS ============ */
+:root {
+  /* COLORS */
+  --color-dark-slate: #1f314f;
+  --color-medium-slate: #68778d;
+  --color-light-slate: #d5e1ef;
+  --color-white: #ffffff;
+  --color-primary-blue: #2c7dfa;
+  --color-secondary-blue: #3685ff;
+  --color-dark: #000000;
+  /* SPACING */
+  --spacing-small: 1rem; /* 16px */
+  --spacing-medium: 1.5rem; /* 24px */
+  --spacing-large: 2.5rem; /* 40px */
+  /* BORDER RADIUS */
+  --radius-card: 1.25rem; /* 20px */
+  /* TYPOGRAPHY */
+  --font-size-heading: 1.375rem; /* 22px */
+  --font-size-body: 0.9375rem; /* 15px */
+}
+
+/* ============ BASE STYLE ============ */
+body {
+  font-family: "Outfit", sans-serif;
+  height: 100vh;
+  background-color: var(--color-light-slate);
+  color: var(--color-dark);
+  display: grid;
+  place-content: center;
+}
+
+/* ============ UTILITIES ============ */
+.flex-column-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ============ COMPONENT: CARD ============ */
+.card {
+  gap: var(--spacing-medium);
+  max-width: 20rem;
+  padding: var(--spacing-small) var(--spacing-small) var(--spacing-large)
+    var(--spacing-small);
+  border-radius: var(--radius-card);
+  background: var(--color-white, #fff);
+  box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 0.05);
+
+  .card__image {
+    width: 18rem;
+    height: 18rem;
+    border-radius: 0.625rem;
+    background: var(--color-primary-blue);
+  }
+
+  .card__content {
+    padding: 0 var(--spacing-small);
+    gap: var(--spacing-small);
+
+    .card__title {
+      color: var(--color-dark-slate);
+      text-align: center;
+      font-size: var(--font-size-heading);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .card__description {
+      color: var(--color-medium-slate);
+      text-align: center;
+      font-size: var(--font-size-body);
+      font-weight: 400;
+      line-height: 1.4;
+      letter-spacing: 0.2px;
+    }
+  }
+}
